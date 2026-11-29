@@ -1,5 +1,5 @@
--- Un saludo pal Josué 👋
---
+-- Un saludo pal Josué 
+--ojo que andamos siguiendo el plan que mando josue por el pdf, por eso es un postgre
 -- =====================================================================
 -- LukIA · Base de datos (PostgreSQL / Neon) · compatible con SQLx
 -- Uso:  sqlx migrate run   (guardar como migrations/0001_inicial.sql)
